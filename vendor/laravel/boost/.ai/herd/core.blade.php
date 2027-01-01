@@ -1,0 +1,1 @@
+- Herd always serves the app at `https?://[kebab-case-project-dir].test`; never start a server. Get URLs from `get-absolute-url`.

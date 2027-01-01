@@ -1,0 +1,1 @@
+- [Laravel Cloud](https://cloud.laravel.com/) is the fastest way to deploy and scale Laravel applications.
