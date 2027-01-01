@@ -22,7 +22,7 @@ return new class extends Migration
 
             $table->string('title');
             $table->string('author');
-            $table->year('publication_year')->nullable();
+            $table->unsignedSmallInteger('publication_year')->nullable();
             $table->string('cover_image')->nullable();
 
             $table->enum('reading_status', [
