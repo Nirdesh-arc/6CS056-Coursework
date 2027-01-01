@@ -1,0 +1,17 @@
+/node_modules
+/vendor
+/.env
+/.env.*
+!.env.example
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/logs/*
+/bootstrap/cache/*.php
+.phpunit.cache
+.DS_Store
+Thumbs.db
